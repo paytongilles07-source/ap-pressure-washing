@@ -666,7 +666,7 @@ export default function Home() {
             Tell us what you need cleaned — we&apos;ll follow up with pricing and availability.
           </p>
         </div>
-        <form className="mx-auto mt-16 flex max-w-xl flex-col gap-5">
+        <form action="https://formspree.io/f/xzdknyzj" method="POST" className="mx-auto mt-16 flex max-w-xl flex-col gap-5">
           <input
             type="text"
             name="name"
@@ -686,7 +686,7 @@ export default function Home() {
             className="rounded-2xl border-2 border-[#1c5a85]/15 bg-white px-5 py-4 font-medium text-neutral-900 shadow-sm outline-none transition-all duration-300 focus:border-[#2a6fa3] focus:ring-4 focus:ring-[#2a6fa3]/20"
           />
           <textarea
-            name="message"
+            name="details"
             placeholder="What do you need cleaned?"
             rows={4}
             className="rounded-2xl border-2 border-[#1c5a85]/15 bg-white px-5 py-4 font-medium text-neutral-900 shadow-sm outline-none transition-all duration-300 focus:border-[#2a6fa3] focus:ring-4 focus:ring-[#2a6fa3]/20"
