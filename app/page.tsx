@@ -102,7 +102,7 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-[#eef6ff] via-white to-[#f8fafc] ...text-neutral-900 antialiased">
       {/* NAVBAR */}
-      <header className="sticky top-0 z-50 border-b-4 border-blue-500 bg-white/98 shadow-[0_6px_28px_-10px_rgba(15,59,95,0.18)] backdrop-blur-md transition-all duration-300">
+      <header className="sticky top-0 z-50 border-b-4 border-blue-500 bg-[#0f3b5f] shadow-[0_6px_28px_-10px_rgba(15,59,95,0.18)] backdrop-blur-md transition-all duration-300">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
           <a
             href="#"
@@ -113,23 +113,23 @@ export default function Home() {
               alt="AP Pressure Washing logo"
               width={50}
               height={50}
-              className="h-10 w-auto shrink-0 object-contain sm:h-[50px] sm:w-auto"
+              className="h-12 w-auto shrink-0 object-contain sm:h-[50px] sm:w-auto"
               priority
             />
-            <span className="truncate text-lg font-extrabold tracking-tight text-[#0f3b5f] sm:text-xl">
+            <span className="truncate text-lg font-extrabold tracking-tight text-white sm:text-xl">
               AP Pressure Washing
             </span>
           </a>
           <nav className="flex shrink-0 items-center gap-3 sm:gap-8" aria-label="Primary">
             <a
               href="#services"
-              className="text-sm font-bold text-[#0f172a] underline-offset-4 transition-all duration-300 hover:scale-105 hover:text-[#1c5a85] hover:underline sm:text-base"
+              className="text-sm font-bold text-white underline-offset-4 transition-all duration-300 hover:scale-105 hover:text-blue-200 hover:underline sm:text-base"
             >
               Services
             </a>
             <a
               href="#quote"
-              className="text-sm font-bold text-[#0f172a] underline-offset-4 transition-all duration-300 hover:scale-105 hover:text-[#1c5a85] hover:underline sm:text-base"
+              className="text-sm font-bold text-white underline-offset-4 transition-all duration-300 hover:scale-105 hover:text-blue-200 hover:underline sm:text-base"
             >
               Quote
             </a>
@@ -537,7 +537,7 @@ export default function Home() {
       </section>
 
       {/* FAST RESPONSE GUARANTEE — gradient with accent */}
-      <section className="relative overflow-hidden border-t-4 border-blue-500 bg-gradient-to-r from-[#0f3b5f] via-[#2a6fa3] to-[#1c5a85] px-4 py-24">
+      <section className="relative overflow-hidden border-t-4 border-[#2a6fa3] bg-gradient-to-r from-[#0f3b5f] via-[#2a6fa3] to-[#1c5a85] px-4 py-24">
         <div
           className="pointer-events-none absolute inset-0 opacity-50"
           style={{
@@ -809,7 +809,7 @@ export default function Home() {
           <img
             src="/logo.png"
             alt="AP Pressure Washing"
-            className="mx-auto h-16"
+            className="mx-auto h-24 drop-shadow-lg"
           />
 
           <h2 className="text-3xl font-extrabold">
