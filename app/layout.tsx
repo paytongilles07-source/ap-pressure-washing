@@ -16,6 +16,9 @@ export const metadata: Metadata = {
   title: "AP Pressure Washing | Lorain County",
   description:
     "Professional pressure washing for homes and businesses in Lorain County, Ohio. Free estimates. Call 216-268-9555.",
+  icons: {
+    icon: "/favicon.png",
+  },
 };
 
 export default function RootLayout({
