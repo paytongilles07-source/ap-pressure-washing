@@ -151,7 +151,7 @@ export default function Home() {
         >
           <Phone className="h-5 w-5 shrink-0 sm:h-6 sm:w-6" strokeWidth={2.25} aria-hidden />
           Call Now
-          
+
         </a>
       </div>
 
@@ -167,8 +167,8 @@ export default function Home() {
             priority
           />
           <div className="absolute inset-0 bg-black/50" aria-hidden />
-          
-      
+
+
           <div
             className="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-[#0f3b5f]/70"
             aria-hidden
@@ -190,9 +190,9 @@ export default function Home() {
             Make Your Home Look Brand New
           </h1>
           <p className="mx-auto max-w-2xl text-lg font-medium leading-relaxed text-white/95 sm:text-xl md:text-2xl">
-          ⭐⭐⭐⭐⭐ Rated 5 Stars in Lorain County  
-  
-✔ Student-Owned Local Business
+            ⭐⭐⭐⭐⭐ Rated 5 Stars in Lorain County
+
+            ✔ Student-Owned Local Business
           </p>
           <div className="space-y-3 pt-1">
             <p className="text-xl font-bold text-white sm:text-2xl md:text-3xl">
@@ -210,30 +210,30 @@ export default function Home() {
             <a href="#quote" className={btnWhiteOutline}>
               Get Free Quote
             </a>
-            
-        
-            
+
+
+
           </div>
         </div>
       </section>
       <section className="px-4 py-16 bg-[#f1f7f3] text-center">
-  <h2 className="text-3xl font-extrabold text-[#0f3b5f]">
-    Simple, Affordable Pricing
-  </h2>
+        <h2 className="text-3xl font-extrabold text-[#0f3b5f]">
+          Simple, Affordable Pricing
+        </h2>
 
-  <p className="mt-4 text-lg text-neutral-700">
-    Driveways starting at $99 <br />
-    Most homes: $150–$300 <br />
-    Free quotes — no surprises
-  </p>
+        <p className="mt-4 text-lg text-neutral-700">
+          Driveways starting at $99 <br />
+          Most homes: $150–$300 <br />
+          Free quotes — no surprises
+        </p>
 
-  <a
-    href="#quote"
-    className="mt-6 inline-block rounded-xl bg-green-600 px-6 py-3 font-bold text-white"
-  >
-    Get Free Quote
-  </a>
-</section>
+        <a
+          href="#quote"
+          className="mt-6 inline-block rounded-xl bg-green-600 px-6 py-3 font-bold text-white"
+        >
+          Get Free Quote
+        </a>
+      </section>
 
       {/* SERVICES — white */}
       <section
@@ -343,8 +343,8 @@ export default function Home() {
         </div>
       </section>
 
-     {/* HOUSE BEFORE / AFTER — gray */}
- <section
+      {/* HOUSE BEFORE / AFTER — gray */}
+      <section
         id="house-before-after"
         className={`${sectionShell} bg-[#f8fafc]`}
       >
@@ -570,56 +570,55 @@ export default function Home() {
         </div>
       </section>
 
-{/* REVIEWS — light blue */}
-<section className={`${sectionShell} bg-[#eef6ff]`}>
-  <div className="mx-auto max-w-6xl text-center">
-    <div className="mx-auto mb-4 h-1.5 w-28 rounded-full bg-gradient-to-r from-[#0f3b5f] via-[#2a6fa3] to-[#1c5a85]" aria-hidden />
-    <h2 className="text-4xl font-extrabold text-[#0f3b5f] sm:text-5xl md:text-6xl lg:text-7xl">
-      Customer Reviews
-    </h2>
-    <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-neutral-500 sm:text-lg md:text-xl">
-      Five-star experiences from homeowners across Lorain County.
-    </p>
-  </div>
-
-  <div className="mx-auto mt-16 flex max-w-5xl flex-col gap-6 md:flex-row md:items-start md:justify-center md:gap-5">
-    {[
-      {
-        quote: "My driveway looks brand new. Payton showed up on time, explained everything, and didn’t miss a single spot. You can tell they actually care about the work.",
-        author: "John D. — Elyria",
-      },
-      {
-        quote: "Andy and Payton did an amazing job on our house and sidewalk. Super respectful, worked hard the whole time, and the results honestly surprised me.",
-        author: "Sarah M. — Lorain",
-      },
-      {
-        quote: "Fast, affordable, and way better than I expected. These guys are legit — I’ll definitely be calling them again.",
-        author: "Mike R. — Amherst",
-      },
-    ].map((r, i) => (
-      <div
-        key={r.author}
-        className={`group flex min-h-[228px] flex-1 flex-col rounded-2xl border-2 border-[#1c5a85]/12 bg-white p-8 text-left shadow-md transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:shadow-xl md:max-w-sm ${
-          i === 1 ? "md:mt-10" : ""
-        }`}
-      >
-        <div className="flex gap-0.5 text-amber-500" aria-hidden>
-          {Array.from({ length: 5 }).map((_, j) => (
-            <Star key={j} className="h-5 w-5 fill-amber-400" strokeWidth={0} />
-          ))}
+      {/* REVIEWS — light blue */}
+      <section className={`${sectionShell} bg-[#eef6ff]`}>
+        <div className="mx-auto max-w-6xl text-center">
+          <div className="mx-auto mb-4 h-1.5 w-28 rounded-full bg-gradient-to-r from-[#0f3b5f] via-[#2a6fa3] to-[#1c5a85]" aria-hidden />
+          <h2 className="text-4xl font-extrabold text-[#0f3b5f] sm:text-5xl md:text-6xl lg:text-7xl">
+            Customer Reviews
+          </h2>
+          <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-neutral-500 sm:text-lg md:text-xl">
+            Five-star experiences from homeowners across Lorain County.
+          </p>
         </div>
 
-        <p className="mt-5 flex-1 text-lg font-semibold leading-relaxed text-neutral-900">
-          &ldquo;{r.quote}&rdquo;
-        </p>
+        <div className="mx-auto mt-16 flex max-w-5xl flex-col gap-6 md:flex-row md:items-start md:justify-center md:gap-5">
+          {[
+            {
+              quote: "My driveway looks brand new. Payton showed up on time, explained everything, and didn’t miss a single spot. You can tell they actually care about the work.",
+              author: "John D. — Elyria",
+            },
+            {
+              quote: "Andy and Payton did an amazing job on our house and sidewalk. Super respectful, worked hard the whole time, and the results honestly surprised me.",
+              author: "Sarah M. — Lorain",
+            },
+            {
+              quote: "Fast, affordable, and way better than I expected. These guys are legit — I’ll definitely be calling them again.",
+              author: "Mike R. — Amherst",
+            },
+          ].map((r, i) => (
+            <div
+              key={r.author}
+              className={`group flex min-h-[228px] flex-1 flex-col rounded-2xl border-2 border-[#1c5a85]/12 bg-white p-8 text-left shadow-md transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:shadow-xl md:max-w-sm ${i === 1 ? "md:mt-10" : ""
+                }`}
+            >
+              <div className="flex gap-0.5 text-amber-500" aria-hidden>
+                {Array.from({ length: 5 }).map((_, j) => (
+                  <Star key={j} className="h-5 w-5 fill-amber-400" strokeWidth={0} />
+                ))}
+              </div>
 
-        <p className="mt-6 text-sm font-extrabold text-[#1c5a85]">
-          — {r.author}
-        </p>
-      </div>
-    ))}
-  </div>
-</section>
+              <p className="mt-5 flex-1 text-lg font-semibold leading-relaxed text-neutral-900">
+                &ldquo;{r.quote}&rdquo;
+              </p>
+
+              <p className="mt-6 text-sm font-extrabold text-[#1c5a85]">
+                — {r.author}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
 
       {/* ABOUT — gray */}
       <section className={`${sectionShell} bg-[#f8fafc]`}>
@@ -645,7 +644,7 @@ export default function Home() {
                 Locally owned · Lorain County
               </p>
               <p className="text-center text-lg font-bold text-[#0f3b5f]">
-              Focused on quality, results, and customer satisfaction.
+                Focused on quality, results, and customer satisfaction.
               </p>
             </div>
           </div>
@@ -785,7 +784,7 @@ export default function Home() {
             {PHONE_DISPLAY}
           </a>
           <p className="text-xl font-extrabold text-amber-200 sm:text-2xl md:text-3xl">
-          ⚠️ Limited spots this week — book before we’re full
+            ⚠️ Limited spots this week — book before we’re full
           </p>
           <div className="mx-auto flex max-w-lg flex-col gap-4 pt-4 sm:flex-row sm:justify-center">
             <a href={PHONE_TEL} className={`${btnCallPulse} !py-5 !text-lg`}>
@@ -799,37 +798,43 @@ export default function Home() {
         </div>
       </section>
       <section className="bg-[#1e3a5f] text-white px-6 py-16">
-  <div className="max-w-5xl mx-auto text-center space-y-6">
-    
-    <img
-      src="/logo.png"
-      alt="AP Pressure Washing"
-      className="mx-auto h-16"
-    />
+        <p className="text-white/90">
+          Email:
+          <a href="mailto:info@apwashohio.com" className="underline ml-1">
+            info@apwashohio.com
+          </a>
+        </p>
+        <div className="max-w-5xl mx-auto text-center space-y-6">
 
-    <h2 className="text-3xl font-extrabold">
-      AP Pressure Washing
-    </h2>
+          <img
+            src="/logo.png"
+            alt="AP Pressure Washing"
+            className="mx-auto h-16"
+          />
 
-    <p className="text-white/80">
-      Serving Lorain County with reliable, affordable exterior cleaning.
-    </p>
+          <h2 className="text-3xl font-extrabold">
+            AP Pressure Washing
+          </h2>
 
-    <div className="space-y-2 text-white/90">
-      <p>✔ Local Student-Owned Business</p>
-      <p>✔ Fast Response Times</p>
-      <p>✔ Free Estimates</p>
-      <p>✔ 100% Satisfaction Guaranteed</p>
-    </div>
+          <p className="text-white/80">
+            Serving Lorain County with reliable, affordable exterior cleaning.
+          </p>
 
-   
+          <div className="space-y-2 text-white/90">
+            <p>✔ Local Student-Owned Business</p>
+            <p>✔ Fast Response Times</p>
+            <p>✔ Free Estimates</p>
+            <p>✔ 100% Satisfaction Guaranteed</p>
+          </div>
 
-    <p className="text-sm text-white/70 pt-4">
-      No pressure. No commitment. Just a fast, free quote.
-    </p>
 
-  </div>
-</section>
+
+          <p className="text-sm text-white/70 pt-4">
+            No pressure. No commitment. Just a fast, free quote.
+          </p>
+
+        </div>
+      </section>
     </main>
   );
 }
